@@ -51,8 +51,8 @@ android {
         applicationId = "com.badhon495.dhikr"
         minSdk = 24
         targetSdk = 37
-        versionCode = 11
-        versionName = "1.4.1"
+        versionCode = 12
+        versionName = "1.4.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Ship only the languages we actually translate. Keeps the per-app

@@ -3,6 +3,28 @@
 All notable changes to this project are documented here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.4.2] - 2026-11-20
+
+versionCode 12
+
+### Changed
+- Smoother bottom navigation: the selected tab's pill no longer stutters
+  while it expands, and its colour and padding now animate with it.
+- Faster Settings: opening it no longer blocks the screen while encrypted
+  storage is set up, and its backup and Drive objects are reused instead of
+  being rebuilt on every visit.
+- Smoother counter: tap animations, the session timer and the progress ring
+  now redraw only what changed instead of the whole screen.
+- Screens fade in once their data has loaded instead of briefly showing
+  empty placeholders. Insights no longer flashes its "no history yet" screen
+  on every visit.
+- Opening a routine with many steps (such as Asma-ul-Husna) loads its step
+  names in one database query.
+- Screens stop updating while the app is in the background.
+- The Android back gesture now shows the predictive back preview.
+- A refreshed baseline profile ships with the app for faster startup and
+  animations.
+
 ## [1.4.1] - 2026-10-28
 
 versionCode 11
